@@ -45,4 +45,4 @@ Developer · Rust / TypeScript · Embedded & Web
 - ⭐️ 12 📦 wesleyel/elevatorController
 - ⭐️ 11 📦 league-fan/league-fan.github.io
 - ⭐️ 7  📦 wesleyel/war3parser
-- ⭐️ 4  📦 wesleyel/opendict-apple
+- ⭐️ 5  📦 wesleyel/opendict-apple
