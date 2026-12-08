@@ -1,3 +1,3 @@
 # Hi, I'm Wesley 👋
 
-[Blog](https://compile.cv/)
+Blog: [compile.cv](https://compile.cv/)
